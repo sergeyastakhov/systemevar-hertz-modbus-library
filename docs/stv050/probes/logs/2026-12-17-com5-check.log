@@ -1,0 +1,4 @@
+port=COM5 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x3000 count=1
+tx: 01 03 30 00 00 01 8b 0a
+rx (507.1 ms): -
+result: short/no response

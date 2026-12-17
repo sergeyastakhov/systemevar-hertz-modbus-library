@@ -1,0 +1,30 @@
+F0.15 limits and frequency accuracy on STV050U22M2, 2026-12-18
+Conditions: no motor, output 50 Hz, F0.02=2, F0.03=9, F8.18=1, F0.16=1.
+Carrier measured from RAW captures (probe 100X, 100 V/div); peak centers of the
+two dominant FFT sidebands in the 50 Hz line-to-line waveform.
+
+Parameter range:
+  F0.15 raw 5..160 accepted (0.5..16.0 kHz, step 0.1 kHz)
+  raw 4, 0, 161, 65535 -> no Modbus response; previous value unchanged.
+  F0.15 can be written while running; readback confirms the new value.
+
+Measured carrier at 50 Hz:
+  F0.15 5..8   -> ~0.8 kHz (clamped at the effective minimum)
+  F0.15 9      -> 0.9 kHz
+  F0.15 10     -> 1.0 kHz
+  F0.15 20     -> 2.0 kHz
+  F0.15 40     -> 4.0 kHz
+  F0.15 60     -> 6.0 kHz
+  F0.15 80     -> 8.0 kHz
+  F0.15 100    -> 10.0 kHz
+  F0.15 120    -> 12.0 kHz
+  F0.15 160    -> 16.0 kHz
+
+The 50 Hz line-to-line waveform produces sidebands at +/-100 Hz around the
+carrier because of the 50 Hz envelope; the center of the two dominant peaks is
+the carrier. FFT resolution 50 Hz, so the center is known to about +/-0.1 kHz.
+
+At 12.5 Hz output the FFT is dominated by the 2nd carrier harmonic (for example
+F0.15=20 -> FFT peak 4 kHz while the time-domain pulse interval corresponds to
+2 kHz). For F0.15=16 and 20 the actual carrier did not change between 50 and
+12.5 Hz; the lower settings were not rechecked with an independent method.

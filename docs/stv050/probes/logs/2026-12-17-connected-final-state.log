@@ -1,0 +1,12 @@
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0xF000 count=11
+tx: 01 03 f0 00 00 0b 37 0d
+rx (43.2 ms): 01 03 16 00 01 00 02 00 00 00 08 00 00 00 00 00 64 00 00 01 f4 00 00 01 f4 eb dd
+result: 0x0001 (1) 0x0002 (2) 0x0000 (0) 0x0008 (8) 0x0000 (0) 0x0000 (0) 0x0064 (100) 0x0000 (0) 0x01F4 (500) 0x0000 (0) 0x01F4 (500)
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x3000 count=1
+tx: 01 03 30 00 00 01 8b 0a
+rx (20.3 ms): 01 03 02 00 03 f8 45
+result: 0x0003 (3)
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x8000 count=1
+tx: 01 03 80 00 00 01 ad ca
+rx (21.5 ms): 01 03 02 00 1f f9 8c
+result: 0x001F (31)

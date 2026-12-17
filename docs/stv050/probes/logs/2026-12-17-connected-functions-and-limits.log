@@ -1,0 +1,68 @@
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x7000 count=12
+tx: 01 03 70 00 00 0c 5f 0f
+rx (46.3 ms): 01 03 18 00 00 00 00 0c b8 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 f8 82
+result: 0x0000 (0) 0x0000 (0) 0x0CB8 (3256) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0)
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x7000 count=13
+tx: 01 03 70 00 00 0d 9e cf
+rx (48.7 ms): 01 03 1a 00 00 00 00 0c b7 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c3 1b
+result: 0x0000 (0) 0x0000 (0) 0x0CB7 (3255) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0)
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x04 start=0x3000 count=1
+tx: 01 04 30 00 00 01 3e ca
+rx (502.9 ms): -
+result: short/no response
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x1000 count=1
+tx: 01 03 10 00 00 01 80 ca
+rx (20.9 ms): 01 03 02 27 10 a2 78
+result: 0x2710 (10000)
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x1001 count=9
+tx: 01 03 10 01 00 09 d0 cc
+rx (38.7 ms): 01 03 12 00 00 0c b4 00 00 00 00 00 00 00 00 00 00 00 00 00 00 43 f0
+result: 0x0000 (0) 0x0CB4 (3252) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0)
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x7000 count=16
+tx: 01 03 70 00 00 10 5e c6
+rx (55.1 ms): 01 03 20 00 00 00 00 0c b6 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 2c 73 f6
+result: 0x0000 (0) 0x0000 (0) 0x0CB6 (3254) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x012C (300)
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x7000 count=32
+tx: 01 03 70 00 00 20 5e d2
+rx (1009.0 ms): -
+result: short/no response
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x7000 count=64
+tx: 01 03 70 00 00 40 5e fa
+rx (1014.6 ms): -
+result: short/no response
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x7000 count=125
+tx: 01 03 70 00 00 7d 9f 2b
+rx (1000.6 ms): -
+result: short/no response
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x7000 count=17
+tx: 01 03 70 00 00 11 9f 06
+rx (703.6 ms): -
+result: short/no response
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x7000 count=18
+tx: 01 03 70 00 00 12 df 07
+rx (705.1 ms): -
+result: short/no response
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x7000 count=20
+tx: 01 03 70 00 00 14 5f 05
+rx (714.6 ms): -
+result: short/no response
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x7000 count=24
+tx: 01 03 70 00 00 18 5f 00
+rx (710.5 ms): -
+result: short/no response
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x7000 count=31
+tx: 01 03 70 00 00 1f 1e c2
+rx (714.6 ms): -
+result: short/no response
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x7010 count=1
+tx: 01 03 70 10 00 01 9f 0f
+rx (22.0 ms): 01 03 02 00 00 b8 44
+result: 0x0000 (0)
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x1001 count=16
+tx: 01 03 10 01 00 10 11 06
+rx (56.5 ms): 01 03 20 00 00 0c b6 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 c8 1a 2c
+result: 0x0000 (0) 0x0CB6 (3254) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x0000 (0) 0x00C8 (200)
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x1001 count=17
+tx: 01 03 10 01 00 11 d0 c6
+rx (714.4 ms): -
+result: short/no response

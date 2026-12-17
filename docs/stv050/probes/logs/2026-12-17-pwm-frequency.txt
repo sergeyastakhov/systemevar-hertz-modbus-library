@@ -1,0 +1,18 @@
+PWM carrier-frequency check on STV050U22M2, 2026-12-17
+Drive parameters:
+  F0.15 = 60   (carrier-frequency setting; 0.5..16.0 kHz range; 60 -> 6.0 kHz)
+  F0.16 = 1    (carrier frequency temperature compensation enabled)
+  C5.01 = 0    (asynchronous PWM modulation)
+  C5.03 = 0    (random PWM off)
+
+Waveform analysis (corrected captures, probe 100X, 100 V/div):
+  Bus 12.5 Hz, bus FIC 18.4 Hz: typical interval between pulses = 166.6 us
+  -> 6002 Hz. FFT peaks at 6 kHz, 12 kHz, 18 kHz.
+  Bus 50 Hz: typical intervals alternate 162.8 and 170.5 us (mean ~166.7 us)
+  -> ~6.0 kHz; FFT peaks near 5.8/6.2 kHz (5 ms window).
+  The 50 Hz pattern is a six-step envelope; the pulse average still gives 6 kHz.
+
+Conclusion: the PWM carrier is about 6.0 kHz in the tested bus (50/12.5 Hz)
+and FIC (18.4 Hz) modes. It is set by F0.15 and is constant across these modes;
+only the modulation envelope/pulse density changes. F0.16 may lower the carrier
+at high heatsink temperature; that was not observed in these short runs.

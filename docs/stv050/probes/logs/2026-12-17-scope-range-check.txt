@@ -1,0 +1,28 @@
+MSO5074 CH1 vertical-scale check and attenuation test, 50 Hz, 2026-12-17
+Drive running at 50 Hz (D0.00=500); DMM APPA 109N AC V = 250.1 V.
+Scope CH1: 1 MOhm, DC. Owner confirmed DP10007 switch is 100X.
+
+Important: with Attenuation=100X the MSO5074 vertical scale is in actual
+volts/div after probe compensation, not in volts at the probe output. The
+250 V line-to-line signal therefore does not fit at 1..10 V/div.
+
+scale [V/div] | scope measurements
+0.5            | FREQ 101.9 Hz, VRMS 2.3549 V, VPP None, VAVG -0.0571 V
+1.0            | FREQ 101.93 Hz, VRMS 4.4881 V, VPP None, VAVG -0.1145 V
+2.0            | FREQ 50.699 Hz, VRMS 8.6018 V, VPP None, VAVG -0.2019 V
+5.0            | FREQ 50.004 Hz, VRMS 20.569 V, VPP None, VAVG -0.6003 V
+10.0           | FREQ 50.004 Hz, VRMS 40.482 V, VPP None, VAVG -1.1459 V
+
+The readings scale with the scope vertical range while the DMM remains 250 V.
+Captured RAW waveform samples hit the 8-bit limits (codes 0/255); data was clipped.
+
+Attenuation cross-check on the same signal:
+probe=1,   scale=1   -> VRMS 2.5652 V, VPP 6.4588 V  (attenuated probe-output signal)
+probe=100, scale=50  -> VRMS 204.6 V,  VPP None      (still over-range)
+probe=100, scale=100 -> VRMS 256.39 V, VPP 645.88 V  (valid)
+
+Correct captures were made at probe=100, scale=100 V/div, 1 M points:
+50 Hz, 12.5 Hz and FIC 18.4 Hz.
+50 Hz raw: VPP 645.9 V, VRMS 255.6 V; 12.5 Hz: VPP 638.0 V, VRMS 77.3 V;
+FIC 18.4 Hz: VPP ~642 V, VRMS ~103.6 V.
+The flat tops near +-320 V are real (DC-link-limited pulses), not scope clipping.

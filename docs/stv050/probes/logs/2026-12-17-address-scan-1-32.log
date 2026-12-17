@@ -1,0 +1,1 @@
+port=COM6 baud=9600 parity=N stopbits=1 addresses=1..32 start=0x3000 count=1

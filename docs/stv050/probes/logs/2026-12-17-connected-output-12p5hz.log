@@ -1,0 +1,20 @@
+port=COM6 baud=9600 parity=N stopbits=1 address=1 register=0x1000 value=2500 (0x09C4)
+tx: 01 06 10 00 09 c4 8a c9
+rx (22.1 ms): 01 06 10 00 09 c4 8a c9
+result: echoed
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x7000 count=4
+tx: 01 03 70 00 00 04 5e c9
+rx (28.5 ms): 01 03 08 00 ef 00 7d 0c aa 00 3e 45 b3
+result: 0x00EF (239) 0x007D (125) 0x0CAA (3242) 0x003E (62)
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x3000 count=1
+tx: 01 03 30 00 00 01 8b 0a
+rx (21.5 ms): 01 03 02 00 01 79 84
+result: 0x0001 (1)
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x7000 count=4
+tx: 01 03 70 00 00 04 5e c9
+rx (28.0 ms): 01 03 08 00 7d 00 7d 0c 9e 00 16 b7 aa
+result: 0x007D (125) 0x007D (125) 0x0C9E (3230) 0x0016 (22)
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x3000 count=1
+tx: 01 03 30 00 00 01 8b 0a
+rx (22.2 ms): 01 03 02 00 01 79 84
+result: 0x0001 (1)

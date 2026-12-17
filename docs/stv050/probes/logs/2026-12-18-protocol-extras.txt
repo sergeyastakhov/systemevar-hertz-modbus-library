@@ -1,0 +1,21 @@
+Protocol and address checks on STV050U22M2, 2026-12-18
+
+Raw frames (COM6, 9600 8-N-1):
+  FC04 0x3000 (read input registers): no response
+  FC04 0x7000 (read input registers): no response
+  FC03 0x8001 (read holding): no response
+  FC16 F0.15/F0.16 (write 61/1): no response; readback stayed 60/1
+
+Address tests:
+  After setting Fd.02 = 248 in EEPROM and power cycling:
+    read at 248: f8 03 02 00 03 64 51 (0x3000 = 3)
+    read at 248 FD.02: f8 03 02 00 f8 25 d2 (248)
+    read at 248 F0.15/F0.16: f8 03 04 00 3c 00 01 92 f0 (60/1)
+    read at 1: no response
+  After setting Fd.02 = 249 at address 248 and power cycling:
+    read at 249: f9 03 02 00 03 59 91 (status 3)
+    read at 249 FD.02: f9 03 02 00 f9 d9 d2 (249)
+    read at 248: no response
+  After setting Fd.02 = 1 at address 249 and power cycling:
+    read at 1: 01 03 02 00 03 f8 45 (status 3)
+    read at 1 FD.02: 01 03 02 00 01 79 84 (1)

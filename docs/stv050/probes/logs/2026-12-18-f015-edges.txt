@@ -1,0 +1,33 @@
+F0.15 edge-timing check on STV050U22M2, 2026-12-18
+Conditions: output 50 Hz, no motor; positive/negative pulse edges measured on
+the U-V waveform. Times in microseconds; p10/p90 over the detected intervals.
+
+F0.15=60 (known carrier ~6 kHz):
+  positive rise: median 163.2, p10 19.2, p90 170.5; common 162.8 / 170.5
+  positive fall: median 164.4, p10 17.2, p90 170.6; common 170.5 / 162.8
+  negative fall: median 164.6, p10 137.3, p90 170.6; common 170.6 / 162.7
+  negative rise: median 163.8, p10 146.7, p90 170.5; common 162.8 / 170.5
+  pulse-center intervals: median 166.6, p10 17.1, p90 166.7;
+  common 166.6 / 166.7  -> 6.0 kHz.
+  The edge intervals alternate; neither front nor rear is fixed. Both edges
+  move around a fixed center (center-aligned PWM).
+
+F0.15=20:
+  pulse-center intervals: common 500.0 us -> 2.0 kHz; edges also alternate.
+
+Low F0.15 (no fixed edge found):
+  F0.15=5:  positive rise median 811.0 (p10 436.3, p90 1135.7)
+            positive fall median 697.7 (p10 222.2, p90 1467.4)
+            centers common 1250 us, but many different intervals.
+  F0.15=6:  rise median 783.9; fall 876.6; centers not uniform.
+  F0.15=7:  rise median 817.5; fall 839.3; centers common 1250 us.
+  F0.15=8:  rise median 767.1; fall 800.9; centers common 625 us.
+  F0.15=9:  rise 644.1; fall 644.1; centers common 555.6 us.
+  F0.15=10: rise 581.7; fall 578.9; centers common 500.1 us.
+  All four edge types (positive rise/fall and negative fall/rise) vary; no one
+  front/rear edge forms a uniform carrier grid.
+
+Conclusion: the fixed-single-edge assumption does not hold for this drive.
+At 6 kHz, the pulse centers confirm 6.0 kHz while both edges move. At low
+F0.15 the edge marks cannot provide a clean carrier; the FFT lower plateau
+(~0.8 kHz) is not confirmed by edge timestamps.

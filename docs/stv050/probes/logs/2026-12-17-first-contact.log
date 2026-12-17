@@ -1,0 +1,32 @@
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x3000 count=1
+tx: 01 03 30 00 00 01 8b 0a
+rx (512.4 ms): -
+result: short/no response
+port=COM6 baud=9600 parity=N stopbits=1 address=1 function=0x03 start=0x3000 count=1
+tx: 01 03 30 00 00 01 8b 0a
+rx (307.9 ms): -
+result: short/no response
+port=COM6 baud=19200 parity=N stopbits=1 address=1 function=0x03 start=0x3000 count=1
+tx: 01 03 30 00 00 01 8b 0a
+rx (305.5 ms): -
+result: short/no response
+port=COM6 baud=38400 parity=N stopbits=1 address=1 function=0x03 start=0x3000 count=1
+tx: 01 03 30 00 00 01 8b 0a
+rx (301.2 ms): -
+result: short/no response
+port=COM6 baud=9600 parity=E stopbits=1 address=1 function=0x03 start=0x3000 count=1
+tx: 01 03 30 00 00 01 8b 0a
+rx (302.4 ms): -
+result: short/no response
+port=COM6 baud=19200 parity=E stopbits=1 address=1 function=0x03 start=0x3000 count=1
+tx: 01 03 30 00 00 01 8b 0a
+rx (312.4 ms): -
+result: short/no response
+port=COM6 baud=9600 parity=O stopbits=1 address=1 function=0x03 start=0x3000 count=1
+tx: 01 03 30 00 00 01 8b 0a
+rx (302.1 ms): -
+result: short/no response
+port=COM6 baud=9600 parity=N stopbits=2 address=1 function=0x03 start=0x3000 count=1
+tx: 01 03 30 00 00 01 8b 0a
+rx (312.0 ms): -
+result: short/no response
