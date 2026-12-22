@@ -37,5 +37,7 @@ jobs:
         run: ruff check .
       - name: mypy
         run: mypy
+      - name: Check the manifest and the module agree
+        run: python scripts/read_version.py
       - name: pytest
         run: pytest --cov=systemevar_hertz_modbus_library --cov-report=term-missing --cov-fail-under=95
