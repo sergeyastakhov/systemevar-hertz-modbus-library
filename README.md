@@ -129,3 +129,4 @@ pytest
 
 The project is MIT licensed. Source and issues:
 <https://github.com/sergeyastakhov/systemevar-hertz-modbus-library>.
+Release history: [CHANGELOG.md](https://github.com/sergeyastakhov/systemevar-hertz-modbus-library/blob/main/CHANGELOG.md).

@@ -33,7 +33,7 @@ test = [
 Homepage = "https://github.com/sergeyastakhov/systemevar-hertz-modbus-library"
 Repository = "https://github.com/sergeyastakhov/systemevar-hertz-modbus-library"
 Issues = "https://github.com/sergeyastakhov/systemevar-hertz-modbus-library/issues"
-Changelog = "https://github.com/sergeyastakhov/systemevar-hertz-modbus-library/releases"
+Changelog = "https://github.com/sergeyastakhov/systemevar-hertz-modbus-library/blob/main/CHANGELOG.md"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/systemevar_hertz_modbus_library"]
