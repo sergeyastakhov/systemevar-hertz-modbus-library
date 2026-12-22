@@ -11,7 +11,6 @@ import argparse
 import time
 
 import serial
-
 from read_registers import PARITY, STOPBITS, build_request, crc_ok, describe
 
 INTER_FRAME_PAUSE = 0.012

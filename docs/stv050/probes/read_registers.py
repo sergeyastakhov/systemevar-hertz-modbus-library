@@ -58,8 +58,7 @@ def describe(answer: bytes, function: int, count: int) -> str:
     if answer[2] != count * 2 or len(answer) != 5 + count * 2:
         return f"unexpected length: byte count {answer[2]}, frame {len(answer)}"
     values = [
-        int.from_bytes(answer[3 + index * 2 : 5 + index * 2], "big")
-        for index in range(count)
+        int.from_bytes(answer[3 + index * 2 : 5 + index * 2], "big") for index in range(count)
     ]
     return " ".join(f"0x{value:04X} ({value})" for value in values)
 

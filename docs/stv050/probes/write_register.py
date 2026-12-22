@@ -20,8 +20,7 @@ import argparse
 import time
 
 import serial
-
-from read_registers import PARITY, STOPBITS, crc_ok, crc16
+from read_registers import PARITY, STOPBITS, crc16, crc_ok
 
 INTER_FRAME_PAUSE = 0.012
 CONTROL_REGISTER = 0x2000
